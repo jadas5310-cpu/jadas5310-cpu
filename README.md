@@ -13,11 +13,16 @@ I build cross-distro Linux system automation tools, kernel monitors, defensive s
 * **[dotfiles](https://github.com)** — Portable `.bashrc`, `.nanorc`, and `systemd` user timer configs with a one-command `restore.sh` symlink installer.
 * **[terminal-arcade](https://github.com)** — Interactive terminal games and simulations including a Python `curses` Snake game and Conway's Game of Life in Go.
 * **[linux-security-lab](https://github.com)** — Defensive blue-team auditing tools including a Linux startup persistence auditor (`systemd`, `cron`, autostart) and a Shannon entropy password analyzer.
+* **[synth-and-signal](https://github.com)** — Digital signal processing (DSP) and pure-math `.wav` audio synthesis built with Python's `math`, `struct`, and `wave` modules.
+* **[data-lab-cli](https://github.com)** — Live REST API data pipelines and terminal ASCII visualizations powered by Open-Meteo telemetry.
+* **[web-canvas-lab](https://github.com)** — Interactive 2D browser graphics and HTML5 Canvas particle physics simulations using CSS3 and vanilla JavaScript.
 
 ---
 
 ### 💻 Core Toolkit
-`Debian 13` • `Fedora` • `POSIX sh / Bash` • `Python 3` • `Rust` • `C` • `Go` • `Lua` • `AWK` • `SQLite` • `Podman` • `systemd` • `Git`
+`Debian 13` • `Fedora` • `POSIX sh / Bash` • `Python 3` • `Rust` • `C` • `Go` • `Lua` • `AWK` • `SQLite` • `Podman` • `systemd` • `Git` HTML5 / CSS3 / JavaScript 
+
+
 
 
 
