@@ -11,11 +11,14 @@ I build cross-distro Linux system automation tools, kernel monitors, defensive s
 * **[linux-networking-lab](https://github.com)** — Concurrent Go TCP latency monitor, multithreaded Rust TCP echo server, JSON REST API server, AWK & Python `/proc/net/dev` bandwidth tools, and an active socket & `ufw`/`nftables` firewall auditor.
 * **[debian-homelab-containers](https://github.com)** — Rootless Podman `Containerfile` recipes for isolated Debian 13 development sandboxes and containerized web dashboards.
 * **[dotfiles](https://github.com)** — Portable `.bashrc`, `.nanorc`, and `systemd` user timer configs with a one-command `restore.sh` symlink installer.
+* **[terminal-arcade](https://github.com)** — Interactive terminal games and simulations including a Python `curses` Snake game and Conway's Game of Life in Go.
+* **[linux-security-lab](https://github.com)** — Defensive blue-team auditing tools including a Linux startup persistence auditor (`systemd`, `cron`, autostart) and a Shannon entropy password analyzer.
 
 ---
 
 ### 💻 Core Toolkit
 `Debian 13` • `Fedora` • `POSIX sh / Bash` • `Python 3` • `Rust` • `C` • `Go` • `Lua` • `AWK` • `SQLite` • `Podman` • `systemd` • `Git`
+
 
 
 
