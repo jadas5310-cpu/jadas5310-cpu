@@ -1,19 +1,20 @@
 ### Hi there, I'm Jada! 👋
 
-I build Linux system automation tools, kernel monitors, containerized sandboxes, and low-level utilities on **Debian 13 (Trixie)** using **POSIX Shell, Python, C, and Rust**.
+I build cross-distro Linux system automation tools, kernel monitors, defensive security utilities, and containerized sandboxes on **Debian 13 (Trixie)** and **Fedora** using **POSIX Shell, Python, C, and Rust**.
 
 ---
 
 ### 🛠️ Featured Repositories
 
-* **[debian-scripts](https://github.com)** — POSIX shell scripts, `systemd` user timers, a live Python HTTP dashboard, SQLite log storage, and a SHA-256 file integrity checker.
-* **[debian-systems-projects](https://github.com)** — Low-level C and Rust projects including a `kbuild` Linux kernel module, `ptrace` syscall tracer, `inotify` file watcher, and live `/proc` ANSI terminal monitor.
-* **[linux-networking-lab](https://github.com)** — Multithreaded Rust TCP echo server and `/proc/net/dev` network interface bandwidth diagnostics.
+* **[debian-scripts](https://github.com)** — Cross-distro (`apt` & `dnf`) POSIX shell and Python suite featuring `systemd` user timers, a live HTTP dashboard, SQLite kernel log storage, SHA-256 file integrity checks, an Argon2id/AES-256-GCM encrypted vault, and automated unit tests.
+* **[debian-systems-projects](https://github.com)** — Low-level C and Rust projects including a `kbuild` Linux kernel module, `ptrace` syscall tracer, `inotify` file watcher, live `/proc` ANSI terminal monitor, and an interactive `curses` terminal Snake game.
+* **[linux-networking-lab](https://github.com)** — Multithreaded Rust TCP echo server, JSON REST API server, `/proc/net/dev` interface bandwidth monitor, and an active socket & `ufw`/`nftables` firewall auditor.
 * **[debian-homelab-containers](https://github.com)** — Rootless Podman `Containerfile` recipes for isolated Debian 13 development sandboxes and containerized web dashboards.
 * **[dotfiles](https://github.com)** — Portable `.bashrc`, `.nanorc`, and `systemd` user timer configs with a one-command `restore.sh` symlink installer.
 
 ---
 
 ### 💻 Core Toolkit
-`Debian 13` • `POSIX sh / Bash` • `Python 3` • `Rust` • `C` • `SQLite` • `Podman` • `systemd` • `Git`
+`Debian 13` • `Fedora` • `POSIX sh / Bash` • `Python 3` • `Rust` • `C` • `SQLite` • `Podman` • `systemd` • `Git`
+
 
